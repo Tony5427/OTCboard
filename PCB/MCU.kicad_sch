@@ -3861,7 +3861,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0c9a469d-d115-4444-a73c-65077c0a72ed")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 256.54 140.97 0)
 			(effects
 				(font
@@ -3911,7 +3911,7 @@
 		(instances
 			(project "OTCboard"
 				(path "/f410b0a0-725c-464e-80be-c0074224226d/14486a70-ff57-4274-bd42-24831c317bcd"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -4723,7 +4723,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3b1bad70-00d5-4d95-9d7d-ccbf7ec67f19")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 262.89 153.67 0)
 			(effects
 				(font
@@ -4773,7 +4773,7 @@
 		(instances
 			(project "OTCboard"
 				(path "/f410b0a0-725c-464e-80be-c0074224226d/14486a70-ff57-4274-bd42-24831c317bcd"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -4975,7 +4975,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ebdbbaa-ab76-473e-8636-dfdb1865bcbe")
-		(property "Reference" "FB2"
+		(property "Reference" "FB1"
 			(at 264.1092 132.715 90)
 			(effects
 				(font
@@ -5077,7 +5077,7 @@
 		(instances
 			(project "OTCboard"
 				(path "/f410b0a0-725c-464e-80be-c0074224226d/14486a70-ff57-4274-bd42-24831c317bcd"
-					(reference "FB2")
+					(reference "FB1")
 					(unit 1)
 				)
 			)
