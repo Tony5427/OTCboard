@@ -830,16 +830,16 @@
       {
         "filename": "OTCboard.kicad_sch",
         "name": "OTCboard",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "f410b0a0-725c-464e-80be-c0074224226d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D1-10,#PWR1-88,J1,R1-13,#FLG1-5,C1-31,FB1,NT1,H1-4,S1,SW1,TP1-8,U1-14,Y1",
     "variants": []
   },
   "sheets": [
     [
       "f410b0a0-725c-464e-80be-c0074224226d",
-      "Root"
+      "OTCboard"
     ],
     [
       "14486a70-ff57-4274-bd42-24831c317bcd",
