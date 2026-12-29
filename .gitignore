@@ -7,7 +7,7 @@
 *.d
 *.su
 *.mk
-.history
+PCB/.history
 
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
