@@ -1,0 +1,4 @@
+../Core/Src/keypad.c:36:13:read_raw	16	static
+../Core/Src/keypad.c:44:6:keypad_init	48	static
+../Core/Src/keypad.c:83:9:keypad_travel_um	16	static
+../Core/Src/keypad.c:88:6:keypad_step	48	static
